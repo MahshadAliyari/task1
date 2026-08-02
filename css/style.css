@@ -36,10 +36,10 @@ p {
 table {
     border-collapse: collapse;
     width: 100%;
-    border-color: black;
     border-radius: 10px;
 }
 th, td {
+    border: 1px solid brown;
     text-align: center;
 }
 footer{
