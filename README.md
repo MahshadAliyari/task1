@@ -44,28 +44,6 @@
 
 ---
 
-## ساختار پروژه
-
-```text
-
-my-journey
-
-│
-
-├── index.html
-
-├── style.css
-
-├── images
-
-│   └── web-development.jpg
-
-│
-
-└── README.md
-
----
-
 ## Screenshot
 
 ![Project Screenshot](screenshot1.png)
